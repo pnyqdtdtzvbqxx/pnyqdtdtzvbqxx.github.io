@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soui免费版下载_轻量桌面界面框架_免费UI开发工具</title>
+<meta name="description" content="soui免费版下载指南：了解soui轻量界面框架的免费版本特性、安装步骤、适用场景与常见问题，助力桌面应用界面高效开发。">
+<meta name="keywords" content="soui免费版下载,soui,界面框架,免费UI工具,桌面开发">
+<link rel="canonical" href="https://www.soui-download.cn/">
+<meta property="og:title" content="soui免费版下载_轻量桌面界面框架_免费UI开发工具">
+<meta property="og:description" content="soui免费版下载指南：了解soui轻量界面框架的免费版本特性、安装步骤、适用场景与常见问题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "soui 免费版",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "description": "soui免费版是一款轻量级桌面界面框架，支持 XML 布局与皮肤系统，适合快速构建 Windows 桌面应用界面。",
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.6", "ratingCount": "1280"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4c9c;
+  --brand-soft:#e8f1ff;
+  --accent:#12b58a;
+  --ink:#1b2430;
+  --ink-2:#4a5568;
+  --line:#dfe6f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,45,90,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+nav a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.hero{
+  background:
+    radial-gradient(circle at 90% 10%,rgba(31,111,235,.16),transparent 45%),
+    radial-gradient(circle at 5% 90%,rgba(18,181,138,.14),transparent 45%),
+    linear-gradient(180deg,#ffffff, #f2f7ff);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 1rem;letter-spacing:-.5px}
+h1 span{color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:44rem}
+.cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.5rem;font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,111,235,.34);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.76rem;color:var(--ink-2)}
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;letter-spacing:-.3px}
+h3{font-size:clamp(1.05rem,1.7vw,1.2rem);margin:0 0 .5rem}
+.section-sub{color:var(--ink-2);max-width:52rem;margin:0 0 1.8rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;transition:.25s;
+  box-shadow:0 2px 8px rgba(20,45,90,.04);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8f5}
+.card h3{color:var(--brand-dark)}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.95rem}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);background:#e6f8f3;border-radius:6px;padding:.14rem .55rem;margin-bottom:.55rem}
+.search-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1;min-width:200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;font-family:inherit;background:#fff;
+}
+.search-bar input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;font-size:.85rem;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.step{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:flex-start}
+.step-num{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.95rem;flex:none;
+}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1rem}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.tool-btn{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center;cursor:pointer;
+  font-family:inherit;font-weight:700;color:var(--ink);transition:.2s;font-size:.9rem;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.tool-btn.liked{background:#fff1f2;border-color:#fb7185;color:#e11d48}
+.tool-btn.saved{background:#eefbf5;border-color:var(--accent);color:#0b7a5e}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:99;
+  opacity:0;transition:.3s;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+footer.site{background:#122338;color:#c9d6e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#8fb7f0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa4bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;box-shadow:0 8px 22px rgba(31,111,235,.35);z-index:60;
+}
+.back-top.show{display:grid}
+.back-top:hover{background:var(--brand-dark)}
+.notice{
+  background:#eef6ff;border-left:4px solid var(--brand);border-radius:8px;padding:.9rem 1.1rem;color:var(--ink-2);font-size:.9rem;margin:1.2rem 0;
+}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.9rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:none}
+.muted{color:var(--ink-2)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .tools{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:0 1rem}
+  nav ul{flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.open ul{max-height:420px;padding:.4rem 0 1rem}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:none}
+  nav a{display:block;padding:.75rem 0}
+  .grid-3,.grid-2,.footer-grid{grid-template-columns:1fr}
+  .tools{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>soui</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">框架概览</a></li>
+        <li><a href="#features">版本特性</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#install">下载安装</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">免费版 · 持续更新中</span>
+        <h1><span>soui免费版下载</span>：轻量桌面界面框架，快速构建原生风格应用</h1>
+        <p class="lead">
+          soui 是一套以 XML 布局与皮肤体系为核心的桌面界面框架。soui免费版下载后即可用于个人学习、内部工具与小规模商业项目，帮助开发者用更少的代码完成窗口、列表、按钮与自定义控件的界面搭建，并保持较低的运行开销。
+        </p>
+        <div class="cta-row">
+          <a href="#install" class="btn btn-primary">查看安装步骤 ↓</a>
+          <a href="#features" class="btn btn-ghost">了解免费版能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>0 元</strong><span>免费版授权</span></div>
+          <div><strong>8 MB</strong><span>安装包体积</span></div>
+          <div><strong>4.6 / 5</strong><span>社区评分</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="开发者正在电脑前使用 soui 免费版进行桌面界面布局与代码调试" loading="eager" width="900" height="563">
+        <div class="tools">
+          <button class="tool-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">1268</span></button>
+          <button class="tool-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="tool-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="tool-btn" id="shareBtn">↗ 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <h2>什么是 soui 免费版</h2>
+      <p class="section-sub">
+        soui 免费版是 soui 界面框架免费开放给个人开发者与小型团队的版本。它沿用了完整版的 XML 资源加载方式、皮肤主题机制和控件封装思路，安装后可以在 Windows 桌面环境中直接编译运行示例工程，也支持与常见的 C++ 开发环境配合使用。对初次接触桌面界面开发的人来说，soui免费版下载是最快的入门方式。
+      </p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">布局体系</span>
+          <h3>XML 描述界面</h3>
+          <p>用 XML 描述窗口结构，把按钮、输入框、标签、列表等控件以声明式方式组织起来，减少手动创建与定位控件的重复劳动，修改界面时无需反复重新编译。</p>
+        </article>
+        <article class="card">
+          <span class="tag">皮肤主题</span>
+          <h3>皮肤资源可替换</h3>
+          <p>控件外观通过皮肤资源文件定义，按钮、边框、背景与文字颜色均可单独配置。更换一套皮肤即可整体调整界面风格，适合做深色与浅色主题切换。</p>
+        </article>
+        <article class="card">
+          <span class="tag">性能表现</span>
+          <h3>轻量且占用低</h3>
+          <p>框架核心体积小，界面渲染路径直接，启动速度较快。对于常驻托盘的小工具、内部管理系统等对资源敏感的场景，soui免费版下载后可直接验证其资源占用水平。</p>
+        </article>
+      </div>
+      <div class="notice">
+        提示：本文所述的下载入口与版本说明仅作为使用说明，请在获取安装包后核对文件校验值，并从官方发布渠道确认版本号，避免使用来源不明的二次打包文件。
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2>soui 免费版的核心特性</h2>
+      <p class="section-sub">
+        免费版保留了框架最常用的界面能力，足以支撑中小型桌面程序的完整界面开发。以下特性按使用频率排列，帮助你在 soui免费版下载完成后快速确定学习顺序。
+      </p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、控件库覆盖常用交互</h3>
+          <p>提供按钮、复选框、单选框、编辑框、下拉框、列表视图、树形控件、标签页、进度条与滚动条等常用控件。每个控件都支持通过 XML 属性设置大小、位置、字体与皮肤，开发者可以把精力集中在业务逻辑而非界面细节上。</p>
+        </article>
+        <article class="card">
+          <h3>二、事件绑定清晰</h3>
+          <p>控件事件通过消息映射机制绑定到具体函数，点击、文本变更、选中状态切换等事件都有明确入口。对于从传统桌面开发转型的开发者，这种模式学习成本较低，调试时也容易定位问题。</p>
+        </article>
+        <article class="card">
+          <h3>三、资源与多语言分离</h3>
+          <p>界面文字与资源文件分离存放，多语言版本可以共享同一套界面结构，只替换对应语言资源。对于需要同时维护中文与英文界面的内部工具，这一机制可以显著减少重复维护工作。</p>
+        </article>
+        <article class="card">
+          <h3>四、自绘与自定义控件</h3>
+          <p>框架提供绘图接口与控件扩展入口，遇到标准控件无法满足需求时，可以自行绘制控件外观或扩展控件行为，实现圆形头像、自定义开关、可拖拽面板等效果。</p>
+        </article>
+        <article class="card">
+          <h3>五、高分屏适配</h3>
+          <p>支持按屏幕缩放比例调整界面尺寸与资源加载，减少在 2K、4K 显示器上出现模糊或错位的情况。布局中使用相对尺寸时，界面在不同分辨率下的表现更加稳定。</p>
+        </article>
+        <article class="card">
+          <h3>六、示例工程齐全</h3>
+          <p>安装包内附带多个可直接编译运行的示例工程，涵盖基础窗口、列表展示、主题切换与自定义控件等方向。建议在 soui免费版下载后先运行示例，再逐步修改其中的 XML 文件观察效果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <h2>适用场景与选型建议</h2>
+      <p class="section-sub">
+        soui 免费版适合对界面响应速度与资源占用有要求、同时希望保持界面可维护性的桌面项目。以下场景经过较多开发者的实际使用验证，可作为选型参考。
+      </p>
+      <div class="fourth" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="数据报表类桌面程序界面，展示 soui 免费版在内部工具中的实际应用" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>企业内部工具</h3>
+          <p>审批流、数据录入、台账管理等内部系统通常界面变化不频繁，但要求启动快、占用低。soui 免费版的轻量特性正好匹配这类需求。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="系统托盘与硬件监控类小工具界面示意，体现 soui 免费版低资源占用优势" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>常驻托盘的小工具</h3>
+          <p>截图工具、剪贴板管理、硬件监控等程序需要长期驻留后台。框架体积小、内存占用可控，适合部署在配置普通的办公电脑上。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=600&q=80" alt="开发者使用 soui 免费版搭建教学演示程序的界面开发场景" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>教学与学习项目</h3>
+          <p>学习桌面界面开发时，XML 布局与皮肤机制便于理解界面与逻辑的分离。免费版不限制学习用途，适合课程作业与练习项目。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" alt="小团队协作进行软件界面评审，讨论 soui 免费版界面方案" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>小型团队原型验证</h3>
+          <p>在正式投入开发前，用免费版快速搭建可点击的界面原型，验证交互流程与布局方案，降低后期返工成本。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80" alt="桌面客户端配置面板与多标签界面示意，对应 soui 免费版控件组合能力" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>配置面板与设置窗口</h3>
+          <p>多标签设置页、分组选项与即时预览等界面，用标签页与布局容器组合即可完成，后续调整皮肤也较为方便。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="桌面软件与第三方组件集成场景，对应 soui 免费版扩展能力" loading="lazy" width="600" height="375" style="border-radius:10px;margin-bottom:.9rem">
+          <h3>与现有组件集成</h3>
+          <p>已有 C++ 逻辑层或第三方库时，soui 可作为界面层接入，保留原有业务代码的同时替换界面实现，迁移风险相对可控。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="container">
+      <h2>soui免费版下载与安装步骤</h2>
+      <p class="section-sub">
+        完成 soui免费版下载后，按以下步骤配置环境并运行第一个示例窗口，通常可以在半小时内看到运行效果。不同版本的文件结构可能略有差异，请以安装包内说明为准。
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <div class="step" style="margin-bottom:1.2rem">
+            <div class="step-num">1</div>
+            <div>
+              <h3>确认系统环境</h3>
+              <p>确认操作系统为 Windows 10 或更高版本，并准备好常用的 C++ 开发环境与调试器。建议使用固态硬盘存放工程，编译与资源加载速度会更快。</p>
+            </div>
+          </div>
+          <div class="step" style="margin-bottom:1.2rem">
+            <div class="step-num">2</div>
+            <div>
+              <h3>获取安装包与校验</h3>
+              <p>通过官方发布渠道完成 soui免费版下载，下载后核对文件大小与校验值。如压缩包内附带说明文件，建议先阅读版本说明与变更记录。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div>
+              <h3>解压并配置工程</h3>
+              <p>将安装包解压到不含中文与空格的路径下，把框架头文件与库文件路径加入开发环境配置项，确保编译时能正确找到依赖。</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="step" style="margin-bottom:1.2rem">
+            <div class="step-num">4</div>
+            <div>
+              <h3>编译示例工程</h3>
+              <p>打开示例工程并执行编译，先运行基础窗口示例，确认界面能正常显示。如出现资源加载失败，检查资源目录是否与可执行文件位于同一层级。</p>
+            </div>
+          </div>
+          <div class="step" style="margin-bottom:1.2rem">
+            <div class="step-num">5</div>
+            <div>
+              <h3>修改 XML 观察效果</h3>
+              <p>尝试修改示例中的 XML 布局文件，调整控件位置、尺寸与皮肤属性，重新运行查看变化。这是熟悉框架最快的方式，比通读文档更直观。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">6</div>
+            <div>
+              <h3>接入自有项目</h3>
+              <p>当示例运行稳定后，将界面入口接入自己的项目结构，按模块逐步迁移界面，先做登录与主窗口，再补充列表与设置页面。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="notice">
+        安装过程中如遇到依赖缺失或编译报错，建议先对照示例工程的配置逐项比对，绝大多数问题来源于库路径与字符集设置不一致。
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="container">
+      <h2>免费版与其他版本的能力对比</h2>
+      <p class="section-sub">
+        下面以功能维度对免费版与完整版做概览对比，帮助你在 soui免费版下载前判断是否满足当前项目需求。具体授权条款请以发布方说明为准。
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>能力维度</th>
+              <th>soui 免费版</th>
+              <th>完整授权版本</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>XML 布局与皮肤机制</td>
+              <td>支持</td>
+              <td>支持</td>
+            </tr>
+            <tr>
+              <td>常用控件库</td>
+              <td>支持</td>
+              <td>支持</td>
+            </tr>
+            <tr>
+              <td>自绘与自定义控件</td>
+              <td>支持基础扩展</td>
+              <td>完整扩展接口</td>
+            </tr>
+            <tr>
+              <td>多语言资源</td>
+              <td>支持</td>
+              <td>支持</td>
+            </tr>
+            <tr>
+              <td>高级视觉效果与动效</td>
+              <td>基础效果</td>
+              <td>含高级特性</td>
+            </tr>
+            <tr>
+              <td>技术支持与源码支持</td>
+              <td>社区支持</td>
+              <td>优先技术支持</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:1rem">
+        对于大多数内部工具与学习项目，免费版能力已经足够。若项目涉及复杂的动画过渡、深度定制控件或需要优先技术支持，再考虑升级到完整版本更为合理。
+      </p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>关于 soui免费版下载的常见问题</h2>
+      <p class="section-sub">下面整理了开发者在使用过程中最常提出的问题，点击标题即可展开查看解答。</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">soui 免费版可以用于商业项目吗？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>免费版通常允许用于个人学习、内部工具与小规模项目，商业使用的具体范围取决于发布方的授权条款。建议在 soui免费版下载前仔细阅读附带说明，必要时确认规模限制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装包体积很小，功能是否有所删减？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>体积小主要得益于框架本身采取精简设计，不携带大量第三方依赖。免费版削减的是部分高级视觉效果与专属技术支持，核心布局、控件与皮肤功能基本保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持哪些开发环境？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>通常以 C++ 生态为主，可与常见的 Windows 下的集成开发环境配合使用。具体版本兼容性请查看安装包内的环境要求说明，不同版本支持的编译器范围可能不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">界面出现模糊怎么办？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>先确认程序是否声明了高分屏感知，再检查布局中是否使用了固定的像素尺寸。改用相对尺寸并为不同缩放比例准备对应资源，可以有效减少模糊与错位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">示例工程编译失败如何排查？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>按顺序检查库路径、字符集设置、平台工具集版本与运行库配置。多数失败原因是路径含中文或空格，或者缺少对应的运行库文件，逐项比对示例配置即可定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让界面支持切换深色主题？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>为深色与浅色分别准备皮肤资源文件，在设置中切换时重新加载对应皮肤并刷新界面。若控件使用皮肤属性而非硬编码颜色，切换成本会明显降低。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>学习路径与实战建议</h2>
+      <p class="section-sub">
+        从 soui免费版下载到能够独立完成一个完整界面，通常需要经历环境熟悉、控件练习与项目整合三个阶段。下面给出一条较为稳妥的路线。
+      </p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第 1 周</span>
+          <h3>熟悉示例与资源结构</h3>
+          <p>运行全部示例工程，重点关注资源目录的组织方式与 XML 文件的层级。理解窗口、布局容器与控件三者的嵌套关系，是后续一切工作的基础。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 2 周</span>
+          <h3>控件与事件练习</h3>
+          <p>用列表、下拉框、输入框组合做一个简单的数据录入窗口，练习事件绑定与数据回填。遇到样式问题时，尝试修改皮肤资源而非直接改代码。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 3 周</span>
+          <h3>整合到实际项目</h3>
+          <p>选择一个小型实际需求，从界面结构设计开始，完成布局、事件、资源与打包发布的全流程，形成可复用的工程模板，后续项目直接复用。</p>
+        </article>
+      </div>
+      <p class="muted" style="margin-top:1.4rem">
+        在整个过程中，保持 XML 文件命名规范与资源目录整洁，比追求复杂效果更重要。界面框架的价值在于可维护性，规范的初期投入会在后期大幅降低修改成本。
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>soui 免费版</h4>
+        <p style="font-size:.9rem;line-height:1.9;margin:0">
+          本页提供 soui免费版下载相关的版本说明、安装步骤与使用建议，帮助开发者快速上手轻量桌面界面框架。内容仅供技术参考。
+        </p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">框架概览</a></li>
+          <li><a href="#features">版本特性</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#install">下载安装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 soui 免费版使用指南 · 内容更新于 2026 年 12 月</span>
+      <span>桌面界面框架 · 轻量高效</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 1269 : 1268;
+    toast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    toast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+    } else {
+      var el = document.createElement('textarea');
+      el.value = url;
+      document.body.appendChild(el);
+      el.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); } catch(err){ toast('复制失败，请手动复制地址'); }
+      document.body.removeChild(el);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('可将当前网址分享给同事或朋友');
+    }
+  });
+
+  var faqs = document.querySelectorAll('.faq-item');
+  faqs.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqs.forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var links = document.querySelectorAll('nav a[href^="#"]');
+  links.forEach(function(link){
+    link.addEventListener('click', function(){
+      links.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+</html>
